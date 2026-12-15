@@ -1,0 +1,51 @@
+# PRESYO NG E&E PRINTS DESIGN AND PRINTING SERVICES
+#
+# Paano baguhin ang presyo:
+#   1. Palitan lang ang numero sa dulo ng linya (walang ₱, walang kuwit sa libo: 1200 hindi 1,200).
+#   2. I-save (sa GitHub: pindutin ang "Commit changes").
+#   3. Mag-a-update ang website nang kusa pagkalipas ng 1 hanggang 3 minuto.
+#
+# Format ng bawat linya:   Kategorya | Item | Presyo | Paalala (puwedeng wala)
+# Puwedeng magdagdag o magbura ng linya. Ang linyang nagsisimula sa # ay hindi lalabas sa website.
+# Kung hindi numero ang presyo (hal. Magtanong), ganoon din ang lalabas.
+
+Print (kada page) | B&W – Short o A4 | 3
+Print (kada page) | B&W – Long | 4
+Print (kada page) | B&W – A3 | 8
+Print (kada page) | May kulay – Short o A4 | 5
+Print (kada page) | May kulay – Long | 7
+Print (kada page) | Full color o buong picture – Short o A4 | 10
+Print (kada page) | Full color o buong picture – Long | 12
+Print (kada page) | Full color – A3 | 20
+
+Xerox (kada page) | B&W – Short o A4 | 2
+Xerox (kada page) | B&W – Long | 3
+Xerox (kada page) | Colored | 5
+Xerox (kada page) | Full color | 10
+
+Photo print | Wallet size | 5
+Photo print | 3R | 10
+Photo print | 4R | 15
+Photo print | 5R | 20
+Photo print | A4 | 40
+Photo print | A3 | 80
+
+Lamination (kada piraso) | ID size | 20
+Lamination (kada piraso) | 4R | 25
+Lamination (kada piraso) | 5R | 30
+Lamination (kada piraso) | Short o A4 | 35
+Lamination (kada piraso) | Long | 40
+Lamination (kada piraso) | A3 | 70
+
+2027 Calendar | Printed A3 – 12 pages | 60 | min. 11 pcs
+2027 Calendar | Printed A3 – 6 pages | 45 | min. 11 pcs
+2027 Calendar | Printed A4 – 12 pages | 30 | min. 11 pcs
+2027 Calendar | Printed A4 – 6 pages | 25 | min. 11 pcs
+2027 Calendar | Canva template (digital, editable) | 60 | ipapadala online
+
+Gifts, signage at iba pa | Customized mug na may thank-you tag | Magtanong
+Gifts, signage at iba pa | Photo keychain | Magtanong
+Gifts, signage at iba pa | Wedding at birthday invitation | Magtanong
+Gifts, signage at iba pa | Tricycle name signage at body number sticker | Magtanong
+Gifts, signage at iba pa | Piso WiFi build at repair | Magtanong
+Gifts, signage at iba pa | Computer, laptop at printer repair | Magtanong
