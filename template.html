@@ -10,7 +10,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="E&amp;E Prints Design and Printing Services">
 <meta property="og:description" content="Print, xerox, lamination, ID picture at personalized gifts sa Jose Panganiban, Camarines Norte. Tingnan ang presyo at kung paano mag-order.">
-<meta property="og:image" content="{{SITE_URL}}/logo.jpg">
+<meta property="og:image" content="{{SITE_URL}}/shop-harap.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="843">
 <meta property="og:locale" content="tl_PH">
 <link rel="icon" type="image/jpeg" href="logo.jpg">
 <link rel="apple-touch-icon" href="logo.jpg">
@@ -21,7 +23,7 @@
   "name": "E&E Prints Design and Printing Services",
   "description": "Printing shop sa Jose Panganiban, Camarines Norte: document printing, xerox, lamination, ID picture, photo printing, customized mugs, photo keychains, invitations, calendars, tricycle signage at stickers, school supplies, bouquet supplies, Piso WiFi at computer repair.",
   "url": "{{SITE_URL}}/",
-  "image": "{{SITE_URL}}/logo.jpg",
+  "image": ["{{SITE_URL}}/shop-harap.jpg", "{{SITE_URL}}/shop-loob.jpg", "{{SITE_URL}}/logo.jpg"],
   "logo": "{{SITE_URL}}/logo.jpg",
   "telephone": "+63 985 112 1430",
   "priceRange": "₱",
@@ -124,6 +126,14 @@ section + section{border-top:1px solid var(--rule)}
 .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;margin-bottom:1.75rem}
 .head p{color:var(--muted);max-width:34rem}
 
+/* Litrato */
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:0 0 2.5rem}
+figure{margin:0}
+figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:var(--tray)}
+figcaption{margin-top:.45rem;font-size:.9rem;color:var(--muted);line-height:1.4}
+.store img{aspect-ratio:1200/843}
+.loc .left{display:grid;gap:1.25rem;align-content:start}
+
 /* Serbisyo */
 .svc{display:grid;gap:2rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin:0;padding:0;list-style:none}
 .svc h3{padding-bottom:.45rem;border-bottom:2px solid var(--ink);margin-bottom:.6rem}
@@ -152,7 +162,7 @@ section + section{border-top:1px solid var(--rule)}
 .loc{display:grid;gap:2rem;grid-template-columns:1fr}
 @media (min-width:52rem){.loc{grid-template-columns:1.3fr 1fr}}
 .map{aspect-ratio:4/3;width:100%;border:0;background:var(--tray);border-radius:8px}
-.loc dl{margin:0;display:grid;gap:1.1rem}
+.loc dl{margin:0;display:grid;gap:1.1rem;align-content:start}
 .loc dt{font-weight:700}
 .loc dd{margin:.1rem 0 0}
 .hours{border-collapse:collapse;margin-top:.2rem}
@@ -215,13 +225,17 @@ footer .links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
   <section id="serbisyo">
     <div class="wrap">
       <div class="head"><h2>Mga serbisyo</h2><p>Dalhin o i-message ang file, picture o design na gusto mo. Kami na ang bahala sa print at finish.</p></div>
+      <div class="shots">
+        <figure><img src="shop-paninda.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="Paninda sa harap ng E&amp;E Prints: bouquet, stickers, laruan at school supplies"><figcaption>Sa harap ng shop: bouquet, stickers, school at party needs.</figcaption></figure>
+        <figure><img src="shop-loob.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="Loob ng E&amp;E Prints: counter, notebooks at school supplies"><figcaption>Sa loob ng shop: counter, notebooks at school supplies.</figcaption></figure>
+      </div>
       <ul class="svc">
         <li><h3>Print at xerox</h3><ul><li>Document printing, B&amp;W at may kulay</li><li>Xerox hanggang A3</li><li>Lamination</li></ul></li>
         <li><h3>Photo at ID</h3><ul><li>Rush ID picture</li><li>Photo printing, wallet hanggang A3</li></ul></li>
         <li><h3>Gifts at souvenirs</h3><ul><li>Customized mug na may thank-you tag</li><li>Photo keychain</li><li>Iba pang personalized gifts</li></ul></li>
         <li><h3>Invitation at calendar</h3><ul><li>Wedding at birthday invitation</li><li>2027 calendar, printed o Canva template</li></ul></li>
         <li><h3>Signage at stickers</h3><ul><li>Tricycle name signage</li><li>Body number stickers</li></ul></li>
-        <li><h3>Supplies at repair</h3><ul><li>School supplies</li><li>Flower bouquet supplies: fuzzy wire, fishtail ribbon, stamen</li><li>Piso WiFi build at repair</li><li>Computer, laptop at printer repair</li></ul></li>
+        <li><h3>Supplies at repair</h3><ul><li>Office at school supplies</li><li>Party needs</li><li>Flower bouquet supplies: fuzzy wire, fishtail ribbon, stamen</li><li>Piso WiFi build at repair</li><li>Computer, laptop at printer repair</li></ul></li>
       </ul>
     </div>
   </section>
@@ -251,7 +265,10 @@ footer .links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
     <div class="wrap">
       <div class="head"><h2>Saan kami makikita</h2></div>
       <div class="loc">
-        <iframe class="map" title="Mapa ng E&amp;E Prints sa Jose Panganiban" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=14.2872769,122.6945241&amp;z=17&amp;output=embed"></iframe>
+        <div class="left">
+          <figure class="store"><img src="shop-harap.jpg" width="1200" height="843" loading="lazy" decoding="async" alt="Harap ng E&amp;E Prints Design and Printing Services sa Purok 4, South Poblacion"><figcaption>Hanapin ang karatulang ito, tapat ng Jose Panganiban Elementary School.</figcaption></figure>
+          <iframe class="map" title="Mapa ng E&amp;E Prints sa Jose Panganiban" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=14.2872769,122.6945241&amp;z=17&amp;output=embed"></iframe>
+        </div>
         <dl>
           <div><dt>Address</dt><dd>Purok 4, South Poblacion, Jose Panganiban, Camarines Norte 4606<br>Tapat ng Jose Panganiban Elementary School</dd></div>
           <div><dt>Oras</dt><dd><table class="hours" id="hours">
